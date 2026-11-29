@@ -1,0 +1,3 @@
+model,validation_trials,predictors,roc_auc,average_precision
+tabular_baseline,9456,116,0.6647770386163937,0.9213990833282818
+disease_intervention,9456,826,0.6653544758894581,0.9222902773452468
