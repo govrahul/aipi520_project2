@@ -1,0 +1,13 @@
+{
+  "test_years": [
+    2015,
+    2016
+  ],
+  "calibration": "uncalibrated",
+  "frozen_model_sha256": "5448cac964396f977c73c6eab220f2190201e166472d9cd46afcd1cdd2d21b86",
+  "base_model_sha256": "a06179e454ddde8d08d7e786bc94a6338682bbac36a16aab70298b5d72969832",
+  "target": "label_broad",
+  "positive_label": 1,
+  "average_precision": "Non-interpolated sum of precision weighted by increases in recall",
+  "calibration_bins": "Up to 10 probability quantile bins with tied scores kept together"
+}
